@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .w{
+            width: 190px;
+            height: 254px;
+            background: darkblue;
+            position: relative;
+            display: flex;
+            place-items: center;
+            place-content: center;
+            overflow:hidden;
+            border-radius: 20px;
+
+        }
+        .w h1{
+            z-index: 1;
+            color:white;
+            font-size: 2em;
+        }
+        .w::before{
+            content: '';
+            position: absolute;
+            width: 100px;
+            background-image: linear-gradient(100deg, rgb(255,255,255),rgb(48,58,100));
+            height: 130%;
+            animation: rotBGing 3s linear infinite;
+            transition:all 0.2s linear ;
+
+        }
+        @keyframes rotBGing{
+                from{
+                    transform:rotate(0deg);
+                }
+                to{
+                    transform:rotate(360deg);
+                }
+        }
+
+
+
+        
+        .w::after{
+            content: "";
+            position: absolute;
+            background: rgb(4, 7, 71);
+            inset:5px;
+            border-radius: 15px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="w"><h1>VIRAT</h1></div>
+    
+</body>
+</html>
